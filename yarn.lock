@@ -467,10 +467,10 @@
   resolved "https://registry.yarnpkg.com/@element-plus/icons-vue/-/icons-vue-2.3.2.tgz#7e9cb231fb738b2056f33e22c3a29e214b538dcf"
   integrity sha512-OzIuTaIfC8QXEPmJvB4Y4kw34rSXdCJzxcD1kFStBvr8bK6X1zQAYDo0CNMjojnfTqRQCJ0I7prlErcoRiET2A==
 
-"@element-plus/nuxt@1.1.5":
-  version "1.1.5"
-  resolved "https://registry.yarnpkg.com/@element-plus/nuxt/-/nuxt-1.1.5.tgz#3c7b6299aefc536c777d0b68783b985c98799348"
-  integrity sha512-ghmwnxAzA8B7OhRm/9ahDHzMCQVk+/urAbQZqUevU7stgCofSNsZ4by6XzwUkPQIIuKQQwgZ7gF6614+KH8ZNw==
+"@element-plus/nuxt@1.2.0":
+  version "1.2.0"
+  resolved "https://registry.yarnpkg.com/@element-plus/nuxt/-/nuxt-1.2.0.tgz#9f3762b646f3fd120aee93ce6759c86281934050"
+  integrity sha512-5fhGWQFmV8dYeCztsZj/zi40rgCSM0O02zJY1qkXeKYPpWeAhDQIye6K5uadnB2meRRJuspDqeh0bbN8n6gGaQ==
   dependencies:
     "@nuxt/kit" "^4.2.2"
     magic-string "^0.30.21"
